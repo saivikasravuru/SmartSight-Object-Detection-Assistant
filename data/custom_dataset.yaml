@@ -1,0 +1,18 @@
+path: dataset
+train: images/train
+val: images/val
+
+names:
+  0: book
+  1: notebook
+  2: pen
+  3: pencil
+  4: eraser
+  5: calculator
+  6: water_bottle
+  7: headphones
+  8: charger
+  9: power_bank
+  10: wallet
+  11: watch
+  12: glasses
